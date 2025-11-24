@@ -1,0 +1,32 @@
+{
+  "temple_id": "time_temple",
+  "temple_name": "时间神殿",
+  "level_id": 1,
+  "level_name": "时钟射击",
+  "difficulty": "easy",
+  "description": "认识时刻 - 在4个时钟中找出正确的时间",
+  "questions": [
+    {
+      "id": 1,
+      "question": "找出显示 3:00 的时钟",
+      "correct_time": { "hour": 3, "minute": 0 },
+      "distractors": [
+        { "hour": 6, "minute": 0 },
+        { "hour": 9, "minute": 0 },
+        { "hour": 12, "minute": 0 }
+      ],
+      "explanation": "3:00是3点整,时针指向3,分针指向12"
+    },
+    {
+      "id": 2,
+      "question": "找出显示 6:00 的时钟",
+      "correct_time": { "hour": 6, "minute": 0 },
+      "distractors": [
+        { "hour": 3, "minute": 0 },
+        { "hour": 9, "minute": 0 },
+        { "hour": 12, "minute": 0 }
+      ],
+      "explanation": "6:00是6点整,时针指向6,分针指向12"
+    }
+  ]
+}
